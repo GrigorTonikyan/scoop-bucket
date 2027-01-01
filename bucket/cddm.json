@@ -1,12 +1,12 @@
 {
-  "version": "4.16.13",
+  "version": "4.16.14",
   "description": "Polyglot Code De-Duplication Meister & Autonomous Refactoring Engine",
   "homepage": "https://git.gt-web-dev.com/gt-dev/cddm",
   "license": "MIT OR Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://git.gt-web-dev.com/gt-dev/cddm/releases/download/v4.16.13/cddm-v4.16.13-x86_64-pc-windows-msvc.zip",
-      "hash": "7df4951b53ecc0f1619c7d046dc41113dfceaf07195c7fa4dc8df04ac95853b3"
+      "url": "https://git.gt-web-dev.com/gt-dev/cddm/releases/download/v4.16.14/cddm-v4.16.14-x86_64-pc-windows-msvc.zip",
+      "hash": "012d103753473dad3fb86287740687ab03be47b95181b0cc0a0ee32d92d287dd"
     }
   },
   "bin": [
